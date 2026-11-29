@@ -13,7 +13,6 @@ I'm a Computer Engineering student interested in building systems at the interse
 - PCB Design & Electronics
 - Hardware/Software Interfaces
 - Robotics
-- Cybersecurity
 
 ### 💻 Technical Skills
 
