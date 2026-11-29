@@ -11,7 +11,6 @@ I'm a Computer Engineering student interested in building systems at the interse
 - Digital Logic & Verilog
 - C/C++
 - PCB Design & Electronics
-- Hardware/Software Interfaces
 - Robotics
 
 ### 💻 Technical Skills
