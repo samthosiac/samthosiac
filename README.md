@@ -24,7 +24,7 @@ I'm a Computer Engineering student interested in building systems at the interse
 ### 🚀 Featured Projects
 
 - **ShieldOps** — Network traffic classification and cybersecurity analysis
-- **ShieldScore** — GitHub repository health scoring tool
+- **GitScore** — GitHub repository health scoring tool
 - **FM Radio Receiver** — Circuit design, PCB assembly and CAD
 - **Bluetooth Speaker Reverse Engineering** — Hardware debugging and modification
 
