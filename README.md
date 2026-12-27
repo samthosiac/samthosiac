@@ -37,5 +37,5 @@ Engineering Electronics • Design of Logic Systems • Circuits, Signals & Syst
 
 ## 🤝 Connect
 - 🌐 **Portfolio:** [sam-thosiac-portfolio.vercel.app](https://sam-thosiac-portfolio.vercel.app/)
-- 💼 **LinkedIn:** [linkedin.com/in/YOUR-LINK](https://www.linkedin.com/in/YOUR-LINK)
+- 💼 **LinkedIn:** [https://www.linkedin.com/in/sam-haendell-thosiac/](https://www.linkedin.com/in/sam-haendell-thosiac/))
 - 📧 **Email:** s.thosiac@gwu.edu
