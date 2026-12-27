@@ -30,12 +30,11 @@ I'm a Computer Engineering student who loves building hardware, from digital log
 - **[Verilog Digital Systems](https://github.com/samthosiac/verilog-digital-systems):** my Verilog and digital-logic projects
 - **[ShieldOps](https://github.com/samthosiac/shieldops):** network traffic classification and cybersecurity analysis
 - **[ShieldScore](https://github.com/samthosiac/shieldscore):** privacy-preserving credit eligibility demo (hackathon)
-- **GitScore:** GitHub repository health scoring tool
 
 ## 📚 Currently Learning
 Engineering Electronics • Design of Logic Systems • Circuits, Signals & Systems • Verilog/RTL • Computer Architecture
 
 ## 🤝 Connect
 - 🌐 **Portfolio:** [sam-thosiac-portfolio.vercel.app](https://sam-thosiac-portfolio.vercel.app/)
-- 💼 **LinkedIn:** [https://www.linkedin.com/in/sam-haendell-thosiac/](https://www.linkedin.com/in/sam-haendell-thosiac/))
+- 💼 **LinkedIn:** [linkedin.com/in/sam-haendell-thosiac](https://www.linkedin.com/in/sam-haendell-thosiac/)
 - 📧 **Email:** s.thosiac@gwu.edu
