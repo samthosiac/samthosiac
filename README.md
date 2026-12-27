@@ -13,7 +13,7 @@ I'm a Computer Engineering student who loves building hardware, from digital log
 
 ## 🔬 Experience
 - **NASA L'SPACE Mission Concept Academy:** Computer/Hardware Engineer, CD&H subsystem
-- **Undergraduate Research:** With GW Graphlab, reproducing the X-SET graph pattern mining hardware accelerator, with an open focus on energy efficiency for the extension of the research.
+- **Undergraduate Research:** With GW GraphLab: reproducing the X-SET graph pattern mining hardware accelerator, and exploring energy-efficiency extensions.
 - **GW Robotics:** Electrical team (power & software)
 
 ## 💻 Technical Skills
