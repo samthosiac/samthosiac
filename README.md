@@ -24,7 +24,7 @@ I'm a Computer Engineering student who loves building hardware, from digital log
 
 ## 🚀 Featured Projects
 - **[Combination Lock](https://github.com/samthosiac/combination-lock):** 4-digit sequence lock from 74HC logic chips: Verilog, gate-level simulation and KiCad PCB
-- **[iPod Speaker Dock](https://github.com/samthosiac/ipod-speaker-dock):** two-channel op-amp amplifier with LED volume meters
+- **[Speaker Dock](https://github.com/samthosiac/ipod-speaker-dock):** two-channel op-amp amplifier with LED volume meters
 - **[FM Radio Receiver](https://github.com/samthosiac/fm-radio-receiver):** circuit design, PCB assembly and CAD
 - **[Bluetooth Speaker Reverse Engineering](https://github.com/samthosiac/bluetooth-speaker-reverse-engineering):** hardware debugging and modification
 - **[Verilog Digital Systems](https://github.com/samthosiac/verilog-digital-systems):** my Verilog and digital-logic projects
